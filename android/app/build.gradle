@@ -1,0 +1,76 @@
+apply plugin: 'com.android.application'
+
+// Ninja shipped with CMake 3.22 uses ANSI paths on Windows. Build a mechanical
+// native-source mirror in our own short ASCII cache; never move the real project.
+def workspaceKey = java.security.MessageDigest.getInstance('SHA-256').digest(rootProject.projectDir.canonicalPath.bytes).encodeHex().toString().take(12)
+def nativeCache = file("${System.getProperty('java.io.tmpdir')}/zhiyu-native-${workspaceKey}")
+def asrBuildSources = new File(nativeCache,'src')
+copy { from file('../../native/sherpa-ncnn-2.1.15'); into new File(asrBuildSources,'sherpa'); exclude 'android/**','.github/**' }
+copy { from file('src/main/cpp'); into new File(asrBuildSources,'jni') }
+
+android {
+    namespace = "com.ccq.xiaozhangben"
+    compileSdk = rootProject.ext.compileSdkVersion
+    ndkVersion '28.2.13676358'
+    defaultConfig {
+        applicationId "com.ccq.xiaozhangben"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode 30
+        versionName "1.0.30"
+        externalNativeBuild {
+            cmake {
+                arguments '-DNCNN_SIMPLEOMP=ON', '-DSHERPA_NCNN_ENABLE_PORTAUDIO=OFF', '-DSHERPA_NCNN_ENABLE_BINARY=OFF', '-DSHERPA_NCNN_ENABLE_TEST=OFF', '-DSHERPA_NCNN_ENABLE_JNI=OFF', '-DSHERPA_NCNN_ENABLE_GENERATE_INT8_SCALE_TABLE=OFF', '-DBUILD_SHARED_LIBS=OFF', '-DCMAKE_POSITION_INDEPENDENT_CODE=ON', '-DCMAKE_CXX_FLAGS_DEBUG=-O2 -g0', '-DCMAKE_C_FLAGS_DEBUG=-O2 -g0', '-DANDROID_STL=c++_static', '-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON', "-DCMAKE_PROJECT_sherpa-ncnn_INCLUDE=${new File(asrBuildSources,'jni/zhiyu-asr.cmake').absolutePath.replace('\\','/')}"
+                targets 'zhiyu_asr'
+            }
+        }
+        // Optional internal test packaging only. The default multi-ABI build
+        // stays unchanged; never changes app identity, signing or ledger paths.
+        if (project.hasProperty('zhiyuDebugAbi')) {
+            def testAbis = project.property('zhiyuDebugAbi').toString().split(',').collect { it.trim() }
+            if (testAbis.isEmpty() || !testAbis.every { it in ['arm64-v8a', 'armeabi-v7a', 'x86', 'x86_64'] }) throw new GradleException('Unsupported internal test ABI')
+            ndk { abiFilters.addAll(testAbis) }
+        }
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        aaptOptions {
+             // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
+             // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
+            ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+    externalNativeBuild { cmake { path new File(asrBuildSources,'sherpa/CMakeLists.txt'); version '3.22.1'; buildStagingDirectory new File(nativeCache,'build') } }
+}
+
+repositories {
+    flatDir{
+        dirs '../capacitor-cordova-android-plugins/src/main/libs', 'libs'
+    }
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
+    implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
+    implementation project(':capacitor-android')
+    testImplementation "junit:junit:$junitVersion"
+    androidTestImplementation "androidx.test.ext:junit:$androidxJunitVersion"
+    androidTestImplementation "androidx.test.espresso:espresso-core:$androidxEspressoCoreVersion"
+    implementation project(':capacitor-cordova-android-plugins')
+}
+
+apply from: 'capacitor.build.gradle'
+
+try {
+    def servicesJSON = file('google-services.json')
+    if (servicesJSON.text) {
+        apply plugin: 'com.google.gms.google-services'
+    }
+} catch(Exception e) {
+    logger.info("google-services.json not found, google-services plugin not applied. Push Notifications won't work")
+}

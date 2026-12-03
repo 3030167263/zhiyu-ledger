@@ -1,0 +1,10 @@
+import {createLucideIcon,type IconNode} from 'lucide-react';
+const shape=(name:string,paths:string[])=>createLucideIcon(name,paths.map((d,i)=>['path',{d,key:String(i)}]) as IconNode);
+export const BicycleScene=shape('BicycleScene',['M8.5 16.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0Zm14 0a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0Z','m5 16 4-8 4 8H5m8 0 4-9 2 9M7 8h4m4-4h2l1 4']);
+export const BikeMotorScene=shape('BikeMotorScene',['M7 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm15 0a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z','M4 12h4l2 5h4l4-5-2-7h-3M2 9h5','m12 3-3 5h4l-2 4']);
+export const BilliardScene=shape('BilliardScene',['M14 13a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0Z','m13 11 8-8M7 11.5h3l-2 4']);
+export const RedEnvelopeScene=shape('RedEnvelopeScene',['M6 3h12a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z','m5 6 7 5 7-5','M14 13a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z']);
+export const PetClinicScene=shape('PetClinicScene',['M3 16c0-2 3-6 5-6s5 4 5 6c0 3-3 2-5 2s-5 1-5-2Z','M3 9l-.5-1.5M6 6V4.5M10 6V4.5M13 9l.5-1.5','M18 11v8m-4-4h8']);
+export const OilCanScene=shape('OilCanScene',['M3 11h4l3-3h5v3l5-2 1 3-6 6H5l-2-7Z','M10 5h5m-2 0v3']);
+export const CarWashScene=shape('CarWashScene',['m4 14 2-5h11l3 5v5H4v-5Zm0 0h16M7 17h1m8 0h1','M6 3 5 5m7-3-1 3m7-2-1 2']);
+export const ToothScene=shape('ToothScene',['M12 5c4-3 9-2 8 4l-2 9c-1 5-4 3-4 0 0-5-4-5-4 0 0 3-3 5-4 0L4 9C3 3 8 2 12 5Z']);

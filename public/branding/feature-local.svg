@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="base" x1="6" y1="5" x2="60" y2="61" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFCF2"/><stop offset="1" stop-color="#FFE2A2"/></linearGradient>
+    <linearGradient id="rim" x1="20" y1="13" x2="43" y2="51" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE5AA"/><stop offset=".5" stop-color="#E7B962"/><stop offset="1" stop-color="#D19B43"/></linearGradient>
+    <linearGradient id="shield" x1="21" y1="18" x2="44" y2="47" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFF0D0"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="18" fill="url(#base)" stroke="#FFFCF0" stroke-width="1.5"/>
+  <path d="M32 13c-5 4-9 5-16 7v13c0 9 7 15 16 20 9-5 16-11 16-20V20c-7-2-11-3-16-7Z" fill="#B98B3A" opacity=".12" transform="translate(1 1)"/>
+  <path d="M32 12c-5 4-9 5-16 7v13c0 9 7 15 16 20 9-5 16-11 16-20V19c-7-2-11-3-16-7Z" fill="url(#rim)"/>
+  <path d="M32 17c-4 3-8 4-12 5v10c0 7 5 12 12 16 7-4 12-9 12-16V22c-4-1-8-2-12-5Z" fill="url(#shield)" stroke="#FFF8E4"/>
+  <path d="m25 32 5 5 9-11" stroke="#6F607D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

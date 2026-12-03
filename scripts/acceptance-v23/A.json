@@ -1,0 +1,2188 @@
+{
+ "classification": [
+  {
+   "id": 1,
+   "profile": "default",
+   "category": "rent",
+   "input": "交房东这个月的租金，微信付了10元"
+  },
+  {
+   "id": 2,
+   "profile": "default",
+   "category": "rent",
+   "input": "合租房的房费，微信付了11元"
+  },
+  {
+   "id": 3,
+   "profile": "default",
+   "category": "rent",
+   "input": "续租单间交房租，微信付了12元"
+  },
+  {
+   "id": 4,
+   "profile": "default",
+   "category": "rent",
+   "input": "租公寓的月租，微信付了13元"
+  },
+  {
+   "id": 5,
+   "profile": "default",
+   "category": "rent",
+   "input": "工作室住房租金，微信付了14元"
+  },
+  {
+   "id": 6,
+   "profile": "default",
+   "category": "utilities",
+   "input": "充了燃气卡，微信付了15元"
+  },
+  {
+   "id": 7,
+   "profile": "default",
+   "category": "utilities",
+   "input": "交电表欠费，微信付了16元"
+  },
+  {
+   "id": 8,
+   "profile": "default",
+   "category": "utilities",
+   "input": "宽带续费，微信付了17元"
+  },
+  {
+   "id": 9,
+   "profile": "default",
+   "category": "utilities",
+   "input": "公摊水费，微信付了18元"
+  },
+  {
+   "id": 10,
+   "profile": "default",
+   "category": "utilities",
+   "input": "补缴物业管理费，微信付了19元"
+  },
+  {
+   "id": 11,
+   "profile": "default",
+   "category": "food",
+   "input": "早餐一笼小笼包，微信付了20元"
+  },
+  {
+   "id": 12,
+   "profile": "default",
+   "category": "food",
+   "input": "打完球去吃牛肉面，微信付了21元"
+  },
+  {
+   "id": 13,
+   "profile": "default",
+   "category": "food",
+   "input": "一份黄焖鸡米饭，微信付了22元"
+  },
+  {
+   "id": 14,
+   "profile": "default",
+   "category": "food",
+   "input": "晚饭点水饺，微信付了23元"
+  },
+  {
+   "id": 15,
+   "profile": "default",
+   "category": "food",
+   "input": "食堂的盖浇饭，微信付了24元"
+  },
+  {
+   "id": 16,
+   "profile": "default",
+   "category": "food",
+   "input": "烤鱼聚餐，微信付了25元"
+  },
+  {
+   "id": 17,
+   "profile": "default",
+   "category": "food",
+   "input": "麻辣烫结账，微信付了26元"
+  },
+  {
+   "id": 18,
+   "profile": "default",
+   "category": "commute",
+   "input": "扫共享单车，微信付了27元"
+  },
+  {
+   "id": 19,
+   "profile": "default",
+   "category": "commute",
+   "input": "公交车刷卡，微信付了28元"
+  },
+  {
+   "id": 20,
+   "profile": "default",
+   "category": "commute",
+   "input": "高速过路费，微信付了29元"
+  },
+  {
+   "id": 21,
+   "profile": "default",
+   "category": "commute",
+   "input": "火车票改签费，微信付了30元"
+  },
+  {
+   "id": 22,
+   "profile": "default",
+   "category": "commute",
+   "input": "机场巴士票，微信付了31元"
+  },
+  {
+   "id": 23,
+   "profile": "default",
+   "category": "commute",
+   "input": "打完游戏叫网约车，微信付了32元"
+  },
+  {
+   "id": 24,
+   "profile": "default",
+   "category": "daily",
+   "input": "补洗衣液，微信付了33元"
+  },
+  {
+   "id": 25,
+   "profile": "default",
+   "category": "daily",
+   "input": "卫生纸一提，微信付了34元"
+  },
+  {
+   "id": 26,
+   "profile": "default",
+   "category": "daily",
+   "input": "买了牙膏，微信付了35元"
+  },
+  {
+   "id": 27,
+   "profile": "default",
+   "category": "daily",
+   "input": "添个拖把，微信付了36元"
+  },
+  {
+   "id": 28,
+   "profile": "default",
+   "category": "daily",
+   "input": "浴室换毛巾，微信付了37元"
+  },
+  {
+   "id": 29,
+   "profile": "default",
+   "category": "daily",
+   "input": "垃圾袋用完补货，微信付了38元"
+  },
+  {
+   "id": 30,
+   "profile": "default",
+   "category": "clothes",
+   "input": "买跑鞋，微信付了39元"
+  },
+  {
+   "id": 31,
+   "profile": "default",
+   "category": "clothes",
+   "input": "冬天的羽绒服，微信付了40元"
+  },
+  {
+   "id": 32,
+   "profile": "default",
+   "category": "clothes",
+   "input": "换条牛仔裤，微信付了41元"
+  },
+  {
+   "id": 33,
+   "profile": "default",
+   "category": "clothes",
+   "input": "衬衫改袖口，微信付了42元"
+  },
+  {
+   "id": 34,
+   "profile": "default",
+   "category": "clothes",
+   "input": "网购袜子，微信付了43元"
+  },
+  {
+   "id": 35,
+   "profile": "default",
+   "category": "snacks",
+   "input": "电影院买爆米花，微信付了44元"
+  },
+  {
+   "id": 36,
+   "profile": "default",
+   "category": "snacks",
+   "input": "便利店买薯片，微信付了45元"
+  },
+  {
+   "id": 37,
+   "profile": "default",
+   "category": "snacks",
+   "input": "买了一包曲奇饼干，微信付了46元"
+  },
+  {
+   "id": 38,
+   "profile": "default",
+   "category": "snacks",
+   "input": "矿泉水一瓶，微信付了47元"
+  },
+  {
+   "id": 39,
+   "profile": "default",
+   "category": "snacks",
+   "input": "下午买果汁，微信付了48元"
+  },
+  {
+   "id": 40,
+   "profile": "default",
+   "category": "entertainment",
+   "input": "台球开台费，微信付了49元"
+  },
+  {
+   "id": 41,
+   "profile": "default",
+   "category": "entertainment",
+   "input": "周末玩密室逃脱，微信付了50元"
+  },
+  {
+   "id": 42,
+   "profile": "default",
+   "category": "entertainment",
+   "input": "桌游店拼场，微信付了51元"
+  },
+  {
+   "id": 43,
+   "profile": "default",
+   "category": "entertainment",
+   "input": "看脱口秀的票，微信付了52元"
+  },
+  {
+   "id": 44,
+   "profile": "default",
+   "category": "entertainment",
+   "input": "游乐园门票，微信付了53元"
+  },
+  {
+   "id": 45,
+   "profile": "default",
+   "category": "entertainment",
+   "input": "唱歌的包厢费，微信付了54元"
+  },
+  {
+   "id": 46,
+   "profile": "default",
+   "category": "entertainment",
+   "input": "给游戏买皮肤，微信付了55元"
+  },
+  {
+   "id": 47,
+   "profile": "default",
+   "category": "medical",
+   "input": "去医院挂号，微信付了56元"
+  },
+  {
+   "id": 48,
+   "profile": "default",
+   "category": "medical",
+   "input": "药店买感冒药，微信付了57元"
+  },
+  {
+   "id": 49,
+   "profile": "default",
+   "category": "medical",
+   "input": "门诊验血，微信付了58元"
+  },
+  {
+   "id": 50,
+   "profile": "default",
+   "category": "medical",
+   "input": "补牙挂账付清，微信付了59元"
+  },
+  {
+   "id": 51,
+   "profile": "default",
+   "category": "medical",
+   "input": "门诊换药，微信付了60元"
+  },
+  {
+   "id": 52,
+   "profile": "default",
+   "category": "medical",
+   "input": "体检套餐，微信付了61元"
+  },
+  {
+   "id": 53,
+   "profile": "default",
+   "category": "study",
+   "input": "考研报名费，微信付了62元"
+  },
+  {
+   "id": 54,
+   "profile": "default",
+   "category": "study",
+   "input": "买英语教材，微信付了63元"
+  },
+  {
+   "id": 55,
+   "profile": "default",
+   "category": "study",
+   "input": "买练习册，微信付了64元"
+  },
+  {
+   "id": 56,
+   "profile": "default",
+   "category": "study",
+   "input": "线上课程学费，微信付了65元"
+  },
+  {
+   "id": 57,
+   "profile": "default",
+   "category": "study",
+   "input": "自习室座位费，微信付了66元"
+  },
+  {
+   "id": 58,
+   "profile": "default",
+   "category": "work",
+   "input": "打印会议材料，微信付了67元"
+  },
+  {
+   "id": 59,
+   "profile": "default",
+   "category": "work",
+   "input": "办公室买订书机，微信付了68元"
+  },
+  {
+   "id": 60,
+   "profile": "default",
+   "category": "work",
+   "input": "工作名片印刷，微信付了69元"
+  },
+  {
+   "id": 61,
+   "profile": "default",
+   "category": "work",
+   "input": "会议室租用费，微信付了70元"
+  },
+  {
+   "id": 62,
+   "profile": "default",
+   "category": "work",
+   "input": "寄公司合同的快递费，微信付了71元"
+  },
+  {
+   "id": 63,
+   "profile": "default",
+   "category": "gift",
+   "input": "给爸妈买生日礼物，微信付了72元"
+  },
+  {
+   "id": 64,
+   "profile": "default",
+   "category": "gift",
+   "input": "朋友婚礼随礼，微信付了73元"
+  },
+  {
+   "id": 65,
+   "profile": "default",
+   "category": "gift",
+   "input": "同事搬家送花，微信付了74元"
+  },
+  {
+   "id": 66,
+   "profile": "default",
+   "category": "gift",
+   "input": "给外甥发压岁钱，微信付了75元"
+  },
+  {
+   "id": 67,
+   "profile": "default",
+   "category": "other",
+   "input": "这笔明确算其他杂项，微信付了76元"
+  },
+  {
+   "id": 68,
+   "profile": "default",
+   "category": "other",
+   "input": "收了一笔杂项手续费，微信付了77元"
+  },
+  {
+   "id": 69,
+   "profile": "default",
+   "category": "other",
+   "input": "这笔支出记为其他，微信付了78元"
+  },
+  {
+   "id": 70,
+   "profile": "default",
+   "category": "other",
+   "input": "零星杂费记杂项，微信付了79元"
+  },
+  {
+   "id": 71,
+   "profile": "rename",
+   "category": "food",
+   "input": "一碗兰州拉面，微信付了80元"
+  },
+  {
+   "id": 72,
+   "profile": "rename",
+   "category": "food",
+   "input": "汉堡店午餐，微信付了81元"
+  },
+  {
+   "id": 73,
+   "profile": "rename",
+   "category": "entertainment",
+   "input": "周末听演唱会，微信付了82元"
+  },
+  {
+   "id": 74,
+   "profile": "rename",
+   "category": "entertainment",
+   "input": "玩街机，微信付了83元"
+  },
+  {
+   "id": 75,
+   "profile": "rename",
+   "category": "medical",
+   "input": "医院急诊，微信付了84元"
+  },
+  {
+   "id": 76,
+   "profile": "rename",
+   "category": "medical",
+   "input": "牙医拔智齿，微信付了85元"
+  },
+  {
+   "id": 77,
+   "profile": "rename",
+   "category": "commute",
+   "input": "通勤等出租车，微信付了86元"
+  },
+  {
+   "id": 78,
+   "profile": "rename",
+   "category": "commute",
+   "input": "买高铁票，微信付了87元"
+  },
+  {
+   "id": 79,
+   "profile": "rename",
+   "category": "study",
+   "input": "报编程课程，微信付了88元"
+  },
+  {
+   "id": 80,
+   "profile": "rename",
+   "category": "study",
+   "input": "准备考试买题库，微信付了89元"
+  },
+  {
+   "id": 81,
+   "profile": "custom",
+   "category": "food",
+   "input": "楼下面馆吃拌面，微信付了90元"
+  },
+  {
+   "id": 82,
+   "profile": "custom",
+   "category": "food",
+   "input": "食堂打一份炒饭，微信付了91元"
+  },
+  {
+   "id": 83,
+   "profile": "custom",
+   "category": "entertainment",
+   "input": "台球俱乐部台费，微信付了92元"
+  },
+  {
+   "id": 84,
+   "profile": "custom",
+   "category": "entertainment",
+   "input": "电影院看首映，微信付了93元"
+  },
+  {
+   "id": 85,
+   "profile": "custom",
+   "category": "daily",
+   "input": "补抽纸，微信付了94元"
+  },
+  {
+   "id": 86,
+   "profile": "custom",
+   "category": "daily",
+   "input": "换沐浴露，微信付了95元"
+  },
+  {
+   "id": 87,
+   "profile": "custom",
+   "category": "clothes",
+   "input": "给自己买风衣，微信付了96元"
+  },
+  {
+   "id": 88,
+   "profile": "custom",
+   "category": "clothes",
+   "input": "运动短裤，微信付了97元"
+  },
+  {
+   "id": 89,
+   "profile": "custom",
+   "category": "medical",
+   "input": "社区医院输液，微信付了98元"
+  },
+  {
+   "id": 90,
+   "profile": "custom",
+   "category": "medical",
+   "input": "买止咳药，微信付了99元"
+  },
+  {
+   "id": 91,
+   "profile": "pref",
+   "category": "entertainment",
+   "input": "台球练习开台，微信付了100元"
+  },
+  {
+   "id": 92,
+   "profile": "pref",
+   "category": "entertainment",
+   "input": "台球陪练费，微信付了101元"
+  },
+  {
+   "id": 93,
+   "profile": "pref",
+   "category": "food",
+   "input": "公司食堂午餐，微信付了102元"
+  },
+  {
+   "id": 94,
+   "profile": "pref",
+   "category": "food",
+   "input": "食堂买早饭，微信付了103元"
+  },
+  {
+   "id": 95,
+   "profile": "pref",
+   "category": "study",
+   "input": "备考买资料，微信付了104元"
+  },
+  {
+   "id": 96,
+   "profile": "pref",
+   "category": "study",
+   "input": "备考模考报名，微信付了105元"
+  },
+  {
+   "id": 97,
+   "profile": "pref",
+   "category": "commute",
+   "input": "出差买动车票，微信付了106元"
+  },
+  {
+   "id": 98,
+   "profile": "pref",
+   "category": "commute",
+   "input": "出差打车，微信付了107元"
+  },
+  {
+   "id": 99,
+   "profile": "pref",
+   "category": "work",
+   "input": "印刷工作手册，微信付了108元"
+  },
+  {
+   "id": 100,
+   "profile": "pref",
+   "category": "work",
+   "input": "印刷宣传册，微信付了109元"
+  }
+ ],
+ "segmentation": [
+  {
+   "id": 1,
+   "group": "单笔停顿",
+   "input": "午饭，花了12，微信支付",
+   "expected": [
+    {
+     "item": "午饭",
+     "cents": 1200,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "group": "单笔停顿",
+   "input": "奶茶花了，13，现金付的",
+   "expected": [
+    {
+     "item": "奶茶",
+     "cents": 1300,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "group": "单笔停顿",
+   "input": "微信付的台球\n14块",
+   "expected": [
+    {
+     "item": "台球",
+     "cents": 1400,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "group": "单笔停顿",
+   "input": "买药。15元。现金",
+   "expected": [
+    {
+     "item": "买药",
+     "cents": 1500,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "group": "单笔停顿",
+   "input": "地铁用微信花了16",
+   "expected": [
+    {
+     "item": "地铁",
+     "cents": 1600,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "group": "单笔停顿",
+   "input": "门票，花了17，现金支付",
+   "expected": [
+    {
+     "item": "门票",
+     "cents": 1700,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "group": "单笔停顿",
+   "input": "洗衣液花了，十八，微信付的",
+   "expected": [
+    {
+     "item": "洗衣液",
+     "cents": 1800,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "group": "单笔停顿",
+   "input": "现金付的电费\n19块",
+   "expected": [
+    {
+     "item": "电费",
+     "cents": 1900,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "group": "单笔停顿",
+   "input": "咖啡。20元。微信",
+   "expected": [
+    {
+     "item": "咖啡",
+     "cents": 2000,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "group": "单笔停顿",
+   "input": "水饺用现金花了21",
+   "expected": [
+    {
+     "item": "水饺",
+     "cents": 2100,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "group": "单笔停顿",
+   "input": "打车，花了22，微信支付",
+   "expected": [
+    {
+     "item": "打车",
+     "cents": 2200,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "group": "单笔停顿",
+   "input": "书本花了，23，现金付的",
+   "expected": [
+    {
+     "item": "书本",
+     "cents": 2300,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "group": "单笔停顿",
+   "input": "微信付的袜子\n24块",
+   "expected": [
+    {
+     "item": "袜子",
+     "cents": 2400,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "group": "单笔停顿",
+   "input": "电影票。25元。现金",
+   "expected": [
+    {
+     "item": "电影票",
+     "cents": 2500,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "group": "单笔停顿",
+   "input": "礼物用微信花了26",
+   "expected": [
+    {
+     "item": "礼物",
+     "cents": 2600,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "group": "单笔停顿",
+   "input": "燃气费，花了27，现金支付",
+   "expected": [
+    {
+     "item": "燃气费",
+     "cents": 2700,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "group": "单笔停顿",
+   "input": "房租花了，28，微信付的",
+   "expected": [
+    {
+     "item": "房租",
+     "cents": 2800,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "group": "单笔停顿",
+   "input": "现金付的牙膏\n29块",
+   "expected": [
+    {
+     "item": "牙膏",
+     "cents": 2900,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "group": "单笔停顿",
+   "input": "衬衫。30元。微信",
+   "expected": [
+    {
+     "item": "衬衫",
+     "cents": 3000,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "group": "单笔停顿",
+   "input": "零食用现金花了31",
+   "expected": [
+    {
+     "item": "零食",
+     "cents": 3100,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "group": "多笔",
+   "input": "打车微信31元；牛肉面现金7元",
+   "expected": [
+    {
+     "item": "打车",
+     "cents": 3100,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "牛肉面",
+     "cents": 700,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "group": "多笔",
+   "input": "书本32元后来薯片8元，都是微信付的",
+   "expected": [
+    {
+     "item": "书本",
+     "cents": 3200,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "薯片",
+     "cents": 800,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "group": "多笔",
+   "input": "袜子微信花了33元，雨伞9元，忘了用哪个账户付的",
+   "expected": [
+    {
+     "item": "袜子",
+     "cents": 3300,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "雨伞",
+     "cents": 900,
+     "account": "",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "group": "多笔",
+   "input": "电影票34元微信支付然后羽绒服10元支付宝支付",
+   "expected": [
+    {
+     "item": "电影票",
+     "cents": 3400,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "羽绒服",
+     "cents": 1000,
+     "account": "支付宝",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "group": "多笔",
+   "input": "礼物花了35元\n餐费花了11元，都是现金",
+   "expected": [
+    {
+     "item": "礼物",
+     "cents": 3500,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "餐费",
+     "cents": 1100,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "group": "多笔",
+   "input": "燃气费微信36元；报刊现金12元",
+   "expected": [
+    {
+     "item": "燃气费",
+     "cents": 3600,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "报刊",
+     "cents": 1200,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "group": "多笔",
+   "input": "房租37元后来船票13元，都是微信付的",
+   "expected": [
+    {
+     "item": "房租",
+     "cents": 3700,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "船票",
+     "cents": 1300,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "group": "多笔",
+   "input": "牙膏微信花了38元，曲奇14元，忘了用哪个账户付的",
+   "expected": [
+    {
+     "item": "牙膏",
+     "cents": 3800,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "曲奇",
+     "cents": 1400,
+     "account": "",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "group": "多笔",
+   "input": "衬衫39元微信支付然后茶叶15元支付宝支付",
+   "expected": [
+    {
+     "item": "衬衫",
+     "cents": 3900,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "茶叶",
+     "cents": 1500,
+     "account": "支付宝",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "group": "多笔",
+   "input": "零食花了40元\n汉堡花了16元，都是现金",
+   "expected": [
+    {
+     "item": "零食",
+     "cents": 4000,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "汉堡",
+     "cents": 1600,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "group": "多笔",
+   "input": "公交微信41元；晚饭现金17元",
+   "expected": [
+    {
+     "item": "公交",
+     "cents": 4100,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "晚饭",
+     "cents": 1700,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "group": "多笔",
+   "input": "早餐42元后来充值游戏18元，都是微信付的",
+   "expected": [
+    {
+     "item": "早餐",
+     "cents": 4200,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "充值游戏",
+     "cents": 1800,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "group": "多笔",
+   "input": "快递费微信花了43元，午饭19元，忘了用哪个账户付的",
+   "expected": [
+    {
+     "item": "快递费",
+     "cents": 4300,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "午饭",
+     "cents": 1900,
+     "account": "",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "group": "多笔",
+   "input": "挂号费44元微信支付然后奶茶20元支付宝支付",
+   "expected": [
+    {
+     "item": "挂号费",
+     "cents": 4400,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "奶茶",
+     "cents": 2000,
+     "account": "支付宝",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "group": "多笔",
+   "input": "面包花了45元\n台球花了21元，都是现金",
+   "expected": [
+    {
+     "item": "面包",
+     "cents": 4500,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "台球",
+     "cents": 2100,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "group": "多笔",
+   "input": "拖把微信46元；买药现金22元",
+   "expected": [
+    {
+     "item": "拖把",
+     "cents": 4600,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "买药",
+     "cents": 2200,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "group": "多笔",
+   "input": "文具47元后来地铁23元，都是微信付的",
+   "expected": [
+    {
+     "item": "文具",
+     "cents": 4700,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "地铁",
+     "cents": 2300,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "group": "多笔",
+   "input": "维修费微信花了48元，门票24元，忘了用哪个账户付的",
+   "expected": [
+    {
+     "item": "维修费",
+     "cents": 4800,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "门票",
+     "cents": 2400,
+     "account": "",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "group": "多笔",
+   "input": "牛肉面49元微信支付然后洗衣液25元支付宝支付",
+   "expected": [
+    {
+     "item": "牛肉面",
+     "cents": 4900,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "洗衣液",
+     "cents": 2500,
+     "account": "支付宝",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "group": "多笔",
+   "input": "薯片花了50元\n电费花了26元，都是现金",
+   "expected": [
+    {
+     "item": "薯片",
+     "cents": 5000,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "电费",
+     "cents": 2600,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "group": "数量和实付",
+   "input": "两份快递费，单价5元，合计10元，现金",
+   "expected": [
+    {
+     "item": "快递费",
+     "cents": 1000,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "group": "数量和实付",
+   "input": "十二点去买挂号费，实付6元微信",
+   "expected": [
+    {
+     "item": "挂号费",
+     "cents": 600,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "group": "数量和实付",
+   "input": "面包买了3件，每件7元，实际支付21元现金",
+   "expected": [
+    {
+     "item": "面包",
+     "cents": 2100,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "group": "数量和实付",
+   "input": "拖把订单号12345，微信付了8元",
+   "expected": [
+    {
+     "item": "拖把",
+     "cents": 800,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "group": "数量和实付",
+   "input": "文具两份，花了9块，微信",
+   "expected": [
+    {
+     "item": "文具",
+     "cents": 900,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "group": "数量和实付",
+   "input": "两份维修费，单价10元，合计20元，现金",
+   "expected": [
+    {
+     "item": "维修费",
+     "cents": 2000,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "group": "数量和实付",
+   "input": "十二点去买牛肉面，实付11元微信",
+   "expected": [
+    {
+     "item": "牛肉面",
+     "cents": 1100,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "group": "数量和实付",
+   "input": "薯片买了3件，每件12元，实际支付36元现金",
+   "expected": [
+    {
+     "item": "薯片",
+     "cents": 3600,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "group": "数量和实付",
+   "input": "雨伞订单号12345，微信付了13元",
+   "expected": [
+    {
+     "item": "雨伞",
+     "cents": 1300,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "group": "数量和实付",
+   "input": "羽绒服两份，花了14块，微信",
+   "expected": [
+    {
+     "item": "羽绒服",
+     "cents": 1400,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "group": "数量和实付",
+   "input": "两份餐费，单价15元，合计30元，现金",
+   "expected": [
+    {
+     "item": "餐费",
+     "cents": 3000,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "group": "数量和实付",
+   "input": "十二点去买报刊，实付16元微信",
+   "expected": [
+    {
+     "item": "报刊",
+     "cents": 1600,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "group": "数量和实付",
+   "input": "船票买了3件，每件17元，实际支付51元现金",
+   "expected": [
+    {
+     "item": "船票",
+     "cents": 5100,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "group": "数量和实付",
+   "input": "曲奇订单号12345，微信付了18元",
+   "expected": [
+    {
+     "item": "曲奇",
+     "cents": 1800,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "group": "数量和实付",
+   "input": "茶叶两份，花了19块，微信",
+   "expected": [
+    {
+     "item": "茶叶",
+     "cents": 1900,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "group": "数量和实付",
+   "input": "两份汉堡，单价20元，合计40元，现金",
+   "expected": [
+    {
+     "item": "汉堡",
+     "cents": 4000,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "group": "数量和实付",
+   "input": "十二点去买晚饭，实付21元微信",
+   "expected": [
+    {
+     "item": "晚饭",
+     "cents": 2100,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "group": "数量和实付",
+   "input": "充值游戏买了3件，每件22元，实际支付66元现金",
+   "expected": [
+    {
+     "item": "充值游戏",
+     "cents": 6600,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "group": "数量和实付",
+   "input": "午饭订单号12345，微信付了23元",
+   "expected": [
+    {
+     "item": "午饭",
+     "cents": 2300,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "group": "数量和实付",
+   "input": "奶茶两份，花了24块，微信",
+   "expected": [
+    {
+     "item": "奶茶",
+     "cents": 2400,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "group": "合计优惠退款",
+   "input": "台球16元，零食6元，合计22元，都是微信",
+   "expected": [
+    {
+     "item": "台球",
+     "cents": 1600,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "零食",
+     "cents": 600,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "group": "合计优惠退款",
+   "input": "买药标价19元，优惠两元，实付17元现金",
+   "expected": [
+    {
+     "item": "买药",
+     "cents": 1700,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "group": "合计优惠退款",
+   "input": "地铁微信18元，早餐现金8元，共计28元",
+   "expected": [
+    {
+     "item": "地铁",
+     "cents": 1800,
+     "account": "微信",
+     "type": "expense",
+     "issue": "conflict"
+    },
+    {
+     "item": "早餐",
+     "cents": 800,
+     "account": "现金",
+     "type": "expense",
+     "issue": "conflict"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "group": "合计优惠退款",
+   "input": "门票退款到账19元，支付宝",
+   "expected": [
+    {
+     "item": "门票",
+     "cents": 1900,
+     "account": "支付宝",
+     "type": "income",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "group": "合计优惠退款",
+   "input": "洗衣液原价25元，实际付20元，微信",
+   "expected": [
+    {
+     "item": "洗衣液",
+     "cents": 2000,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "group": "合计优惠退款",
+   "input": "电费21元，面包11元，合计32元，都是微信",
+   "expected": [
+    {
+     "item": "电费",
+     "cents": 2100,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "面包",
+     "cents": 1100,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "group": "合计优惠退款",
+   "input": "咖啡标价24元，优惠两元，实付22元现金",
+   "expected": [
+    {
+     "item": "咖啡",
+     "cents": 2200,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "group": "合计优惠退款",
+   "input": "水饺微信23元，文具现金13元，共计38元",
+   "expected": [
+    {
+     "item": "水饺",
+     "cents": 2300,
+     "account": "微信",
+     "type": "expense",
+     "issue": "conflict"
+    },
+    {
+     "item": "文具",
+     "cents": 1300,
+     "account": "现金",
+     "type": "expense",
+     "issue": "conflict"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "group": "合计优惠退款",
+   "input": "打车退款到账24元，支付宝",
+   "expected": [
+    {
+     "item": "打车",
+     "cents": 2400,
+     "account": "支付宝",
+     "type": "income",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "group": "合计优惠退款",
+   "input": "书本原价30元，实际付25元，微信",
+   "expected": [
+    {
+     "item": "书本",
+     "cents": 2500,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "group": "合计优惠退款",
+   "input": "袜子26元，薯片16元，合计42元，都是微信",
+   "expected": [
+    {
+     "item": "袜子",
+     "cents": 2600,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    },
+    {
+     "item": "薯片",
+     "cents": 1600,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "group": "合计优惠退款",
+   "input": "电影票标价29元，优惠两元，实付27元现金",
+   "expected": [
+    {
+     "item": "电影票",
+     "cents": 2700,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "group": "合计优惠退款",
+   "input": "礼物微信28元，羽绒服现金18元，共计48元",
+   "expected": [
+    {
+     "item": "礼物",
+     "cents": 2800,
+     "account": "微信",
+     "type": "expense",
+     "issue": "conflict"
+    },
+    {
+     "item": "羽绒服",
+     "cents": 1800,
+     "account": "现金",
+     "type": "expense",
+     "issue": "conflict"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "group": "合计优惠退款",
+   "input": "燃气费退款到账29元，支付宝",
+   "expected": [
+    {
+     "item": "燃气费",
+     "cents": 2900,
+     "account": "支付宝",
+     "type": "income",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "group": "合计优惠退款",
+   "input": "房租原价35元，实际付30元，微信",
+   "expected": [
+    {
+     "item": "房租",
+     "cents": 3000,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "group": "更正",
+   "input": "牙膏微信20元，不对，是19元",
+   "expected": [
+    {
+     "item": "牙膏",
+     "cents": 1900,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "group": "更正",
+   "input": "衬衫现金19块，说错了，20块五",
+   "expected": [
+    {
+     "item": "衬衫",
+     "cents": 2050,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "group": "更正",
+   "input": "零食花了21元，不是微信，是支付宝",
+   "expected": [
+    {
+     "item": "零食",
+     "cents": 2100,
+     "account": "支付宝",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "group": "更正",
+   "input": "公交先说成24元，更正为22元，微信",
+   "expected": [
+    {
+     "item": "公交",
+     "cents": 2200,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "group": "更正",
+   "input": "早餐22元现金，改成23元",
+   "expected": [
+    {
+     "item": "早餐",
+     "cents": 2300,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "group": "更正",
+   "input": "快递费微信25元，不对，是24元",
+   "expected": [
+    {
+     "item": "快递费",
+     "cents": 2400,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "group": "更正",
+   "input": "挂号费现金24块，说错了，25块五",
+   "expected": [
+    {
+     "item": "挂号费",
+     "cents": 2550,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "group": "更正",
+   "input": "面包花了26元，不是微信，是支付宝",
+   "expected": [
+    {
+     "item": "面包",
+     "cents": 2600,
+     "account": "支付宝",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "group": "更正",
+   "input": "拖把先说成29元，更正为27元，微信",
+   "expected": [
+    {
+     "item": "拖把",
+     "cents": 2700,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "group": "更正",
+   "input": "文具27元现金，改成28元",
+   "expected": [
+    {
+     "item": "文具",
+     "cents": 2800,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "group": "更正",
+   "input": "维修费微信30元，不对，是29元",
+   "expected": [
+    {
+     "item": "维修费",
+     "cents": 2900,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "group": "更正",
+   "input": "牛肉面现金29块，说错了，30块五",
+   "expected": [
+    {
+     "item": "牛肉面",
+     "cents": 3050,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "group": "更正",
+   "input": "薯片花了31元，不是微信，是支付宝",
+   "expected": [
+    {
+     "item": "薯片",
+     "cents": 3100,
+     "account": "支付宝",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "group": "更正",
+   "input": "雨伞先说成34元，更正为32元，微信",
+   "expected": [
+    {
+     "item": "雨伞",
+     "cents": 3200,
+     "account": "微信",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "group": "更正",
+   "input": "羽绒服32元现金，改成33元",
+   "expected": [
+    {
+     "item": "羽绒服",
+     "cents": 3300,
+     "account": "现金",
+     "type": "expense",
+     "issue": ""
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "group": "缺失或歧义",
+   "input": "十二点买了两份维修费，微信付的",
+   "expected": [
+    {
+     "item": "维修费",
+     "cents": 0,
+     "account": "微信",
+     "type": "expense",
+     "issue": "missing"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "group": "缺失或歧义",
+   "input": "牛肉面花了12元，忘了怎么付",
+   "expected": [
+    {
+     "item": "牛肉面",
+     "cents": 1200,
+     "account": "",
+     "type": "expense",
+     "issue": "account"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "group": "缺失或歧义",
+   "input": "薯片单价13元，现金，没说总额",
+   "expected": [
+    {
+     "item": "薯片",
+     "cents": 0,
+     "account": "现金",
+     "type": "expense",
+     "issue": "missing"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "group": "缺失或歧义",
+   "input": "雨伞买了三件，支付宝",
+   "expected": [
+    {
+     "item": "雨伞",
+     "cents": 0,
+     "account": "支付宝",
+     "type": "expense",
+     "issue": "missing"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "group": "缺失或歧义",
+   "input": "羽绒服现金大概15块",
+   "expected": [
+    {
+     "item": "羽绒服",
+     "cents": 1500,
+     "account": "现金",
+     "type": "expense",
+     "issue": "uncertain"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "group": "缺失或歧义",
+   "input": "十二点买了两份餐费，微信付的",
+   "expected": [
+    {
+     "item": "餐费",
+     "cents": 0,
+     "account": "微信",
+     "type": "expense",
+     "issue": "missing"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "group": "缺失或歧义",
+   "input": "报刊花了17元，忘了怎么付",
+   "expected": [
+    {
+     "item": "报刊",
+     "cents": 1700,
+     "account": "",
+     "type": "expense",
+     "issue": "account"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "group": "缺失或歧义",
+   "input": "船票单价18元，现金，没说总额",
+   "expected": [
+    {
+     "item": "船票",
+     "cents": 0,
+     "account": "现金",
+     "type": "expense",
+     "issue": "missing"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "group": "缺失或歧义",
+   "input": "曲奇买了三件，支付宝",
+   "expected": [
+    {
+     "item": "曲奇",
+     "cents": 0,
+     "account": "支付宝",
+     "type": "expense",
+     "issue": "missing"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "group": "缺失或歧义",
+   "input": "茶叶现金大概20块",
+   "expected": [
+    {
+     "item": "茶叶",
+     "cents": 2000,
+     "account": "现金",
+     "type": "expense",
+     "issue": "uncertain"
+    }
+   ]
+  }
+ ]
+}

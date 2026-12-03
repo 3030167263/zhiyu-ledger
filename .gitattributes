@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+native/sherpa-ncnn-2.1.15/** -text
+android/app/src/main/assets/asr-zh-small/** -text
+*.png -text
+*.jpg -text
+*.jar -text
+*.bin -text
+*.ico -text
+android/gradlew text eol=lf

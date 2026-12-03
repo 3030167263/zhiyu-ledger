@@ -1,0 +1,38 @@
+html { background: #efebfc; }
+html,body,#root { width: 100%; min-width: 0; max-width: 100%; }
+body { margin: 0; color: #30275d; font-family: "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif; background: #efebfc url('/branding/welcome-background.jpg') center / cover fixed; }
+.pill-demo { max-width: 700px; margin: auto; padding: calc(var(--app-safe-top, 0px) + 100px) 20px calc(var(--app-safe-bottom, 0px) + 40px); }
+.pill-demo * { box-sizing: border-box; }
+.pill-demo-heading { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+.pill-demo-heading img { border-radius: 16px; }
+.pill-demo h1 { font-size: 24px; margin: 0; line-height: 1.4; }
+.pill-demo h2 { font-size: 18px; margin: 0 0 14px; line-height: 1.5; }
+.pill-demo h2 small { font-size: 14px; font-weight: 400; }
+.pill-demo p { line-height: 1.8; font-size: 14px; margin: 8px 0; color: #75688f; }
+.pill-demo-card,.pill-demo-notice { border-radius: 26px; border: 1px solid #fff; background: rgba(255,255,255,.65); box-shadow: 0 8px 30px #8b79aa10; padding: 22px; margin-bottom: 20px; }
+.pill-demo-notice { background: #ede5fa; }
+.pill-demo-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.pill-demo-actions button,.pill-demo-sheet button:not(.pill-demo-backdrop) { border-radius: 16px; padding: 10px 15px; }
+.pill-demo button,.pill-demo-sheet button { min-height: 48px; color: #514177; border: 1px solid #e0d7f5; background: #faf8ff; font: inherit; font-size: 14px; cursor: pointer; overflow-wrap: anywhere; }
+.pill-demo button:focus-visible,.pill-demo-sheet button:focus-visible { outline: 3px solid #7c6cff; outline-offset: 2px; }
+.pill-demo .pill-demo-primary,.pill-demo-sheet .pill-demo-primary { color: #fff; border-color: #aa9bf7; background: linear-gradient(135deg,#a38cff,#7c6cff); }
+.pill-demo-log { display: block; min-height: 44px; margin-top: 16px; font-size: 12px; line-height: 1.7; overflow-wrap: anywhere; color: #776b8c; }
+.pill-demo-options { display: grid; gap: 10px; margin-top: 16px; }
+.pill-demo-options label { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 14px; }
+.pill-demo-options input { width: 22px; height: 22px; accent-color: #7c6cff; }
+.pill-demo-records { list-style: none; padding: 0; margin: 0; }
+.pill-demo-records button { display: flex; align-items: center; gap: 16px; justify-content: space-between; text-align: left; width: 100%; padding: 14px; border-radius: 16px; margin-top: 10px; }
+.pill-demo-records small { display: block; font-size: 11px; opacity: .6; overflow-wrap: anywhere; }
+.pill-demo-records strong { color: #cf5974; }
+.pill-demo-dialog-layer { position: fixed; inset: 0; z-index: 120; display: flex; align-items: flex-end; padding: var(--app-safe-top,0px) var(--app-safe-right,0px) var(--app-safe-bottom,0px) var(--app-safe-left,0px); }
+.pill-demo-backdrop { position: absolute; inset: 0; border: 0; background: #26194355; }
+.pill-demo-sheet { position: relative; width: min(100%,600px); max-height: 85dvh; overflow-y: auto; margin: 0 auto; border-radius: 28px 28px 0 0; padding: 22px; background: #f7f3ff; color: #30275d; outline: none; }
+.pill-demo-sheet header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.pill-demo-sheet header h2 { font-size: 20px; }
+.pill-demo-sheet header button { width: 48px; font-size: 24px; }
+.pill-demo-sheet p { line-height: 1.8; }
+.pill-demo-detail-amount { color: #cf5974; font-size: 32px; font-weight: 700; overflow-wrap: anywhere; }
+.pill-demo-details { display: grid; grid-template-columns: 64px minmax(0,1fr); gap: 12px; line-height: 1.6; }
+.pill-demo-details dt { color: #827493; }.pill-demo-details dd { margin: 0; overflow-wrap: anywhere; }
+.pill-demo-disclaimer { font-size: 12px; color: #827493; }
+@media (max-width: 360px) { .pill-demo { padding-left: 16px; padding-right: 16px; }.pill-demo-card,.pill-demo-notice { padding: 16px; }.pill-demo h1 { font-size: 21px; } }

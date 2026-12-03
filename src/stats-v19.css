@@ -1,0 +1,33 @@
+/* v19 changes are scoped to statistics; existing cards/assets stay intact. */
+.stats-v19 .chart-panel { overflow:clip; }
+.stats-v19 .panel-title { gap:12px; align-items:start; flex-wrap:wrap; }
+.stats-v19 .panel-title>span { overflow-wrap:anywhere; }
+.stats-v19 .pie-content { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; align-items:center; }
+.stats-v19 .pie-content>.chart { height:240px!important; min-width:0; }
+.stats-v19 .category-legend { max-height:340px; overflow:auto; overscroll-behavior:contain; position:relative; min-width:0; padding:3px; scrollbar-gutter:stable; }
+.stats-v19 .category-legend-button { display:grid; grid-template-columns:minmax(0,1fr); width:100%; min-width:0; max-width:100%; min-height:64px; gap:8px; padding:12px; margin-bottom:8px; border:1px solid #ffffffa0; border-radius:16px; background:#ffffff68; color:var(--ink); text-align:left; font:inherit; cursor:pointer; }
+.stats-v19 .category-legend-button[aria-pressed=true] { background:#ded8ff99; outline:2px solid #8b7aee; outline-offset:-2px; }
+.stats-v19 .category-legend-button:focus-visible { outline:2px solid #7162f3; outline-offset:1px; }
+.stats-v19 .legend-heading { display:flex; min-width:0; gap:8px; align-items:center; }
+.stats-v19 .legend-heading>span:last-child { min-width:0; white-space:normal; overflow-wrap:anywhere; }
+.stats-v19 .legend-color { display:inline-block; width:10px; height:10px; border-radius:50%; flex-shrink:0; }
+.stats-v19 .legend-values { display:flex; gap:8px 12px; flex-wrap:wrap; justify-content:space-between; font-size:14px; line-height:1.5; }
+.stats-v19 .legend-values strong { min-width:0; max-width:100%; white-space:normal; overflow-wrap:anywhere; font-variant-numeric:tabular-nums; }
+.stats-v19 .legend-values>span { color:var(--ink-soft); }
+.stats-v19 .chart-panel-trend>.chart,.stats-v19 .chart-panel-period>.chart { height:260px!important; min-height:240px; }
+.stats-v19 .category-comparison-row { padding:10px 0; border-bottom:1px solid #7162f31a; }
+.stats-v19 .comparison-details { display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 12px; font-size:14px; line-height:1.6; }
+.stats-v19 .comparison-details>span { display:flex; align-items:center; gap:8px; overflow-wrap:anywhere; min-width:0; max-width:100%; white-space:normal; }
+.stats-v19 .comparison-details>strong { min-width:0; max-width:100%; white-space:normal; overflow-wrap:anywhere; font-variant-numeric:tabular-nums; }
+.stats-v19 .category-comparison-row>.category-bar-mini { height:24px!important; min-height:24px; }
+.stats-v19 .category-pagination { display:flex; align-items:center; gap:8px; justify-content:space-between; flex-wrap:wrap; margin-top:12px; }
+.stats-v19 .category-pagination button { min-height:44px; padding:8px 12px; border:1px solid #d9d2f7; border-radius:12px; background:#ffffff80; font:inherit; color:var(--ink); }
+.stats-v19 .category-pagination button:disabled { opacity:.45; }
+.stats-v19 .insight-strip { flex-wrap:wrap; }
+.stats-v19 .insight-strip>span { font-size:12px; line-height:1.6; overflow-wrap:anywhere; }
+@media(max-width:720px) {
+  .stats-v19 .pie-content { grid-template-columns:minmax(0,1fr); }
+  .stats-v19 .category-legend { max-height:300px; }
+  .stats-v19 .panel-title h2 { font-size:16px; line-height:1.5; }
+  .stats-v19 .panel-title>span { font-size:12px; line-height:1.6; }
+}

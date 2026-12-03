@@ -1,0 +1,39 @@
+.record-success-host { position: fixed; z-index: 65; top: calc(var(--app-safe-top, env(safe-area-inset-top, 0px)) + 12px); left: calc(var(--app-safe-left, 0px) + 16px); right: calc(var(--app-safe-right, 0px) + 16px); display: flex; justify-content: center; pointer-events: none; }
+.record-success-pill { position: relative; isolation: isolate; box-sizing: border-box; min-height: 58px; min-width: 174px; max-width: 100%; display: inline-flex; align-items: center; justify-content: flex-start; gap: 12px; padding: 8px 20px 8px 9px; border: 1px solid rgba(255,255,255,.78); border-radius: 999px; background: rgba(234,222,255,.5); color: #30275d; box-shadow: inset 0 1px 1px rgba(255,255,255,.9), inset 0 -1px 2px rgba(146,124,220,.12), 0 12px 30px rgba(103,81,210,.18); -webkit-backdrop-filter: blur(18px) saturate(1.35); backdrop-filter: blur(18px) saturate(1.35); pointer-events: auto; cursor: pointer; font-family: inherit; animation: record-pill-enter 180ms cubic-bezier(.22,1,.36,1) both; -webkit-tap-highlight-color: transparent; }
+/* Live backdrop blur + moving optical highlights. The base tint is exactly 50%;
+ * never set opacity: .5 on the whole button (that would fade text and the check).
+ * Reflections move independently, without animating costly blur strength.
+ */
+.record-success-liquid { position: absolute; z-index: 0; inset: 1px; border-radius: inherit; overflow: hidden; pointer-events: none; contain: paint; }
+.record-success-liquid::before { content: ''; position: absolute; inset: -90% -65%; background: linear-gradient(112deg,transparent 30%,rgba(255,255,255,.12) 37%,rgba(255,255,255,.75) 43%,rgba(255,255,255,.14) 48%,transparent 55%),radial-gradient(ellipse at 28% 20%,rgba(177,150,255,.26),transparent 48%); transform-origin: center; animation: record-liquid-flow 3200ms ease-in-out infinite alternate; }
+.record-success-liquid::after { content: ''; position: absolute; inset: -30% -35%; background: radial-gradient(ellipse at 65% 65%,rgba(135,101,242,.24),transparent 44%),radial-gradient(ellipse at 25% 45%,rgba(255,255,255,.3),transparent 38%); animation: record-liquid-caustic 2800ms ease-in-out infinite alternate; }
+.record-success-circle,.record-success-copy { position: relative; z-index: 1; }
+.record-success-pill[data-paused] .record-success-liquid::before,.record-success-pill[data-paused] .record-success-liquid::after { animation-play-state: paused; }
+.record-success-pill:focus-visible { outline: 3px solid #7160db; outline-offset: 4px; }
+.record-success-pill[data-blocked] { visibility: hidden; pointer-events: none; }
+.record-success-pill[data-blocked], .record-success-pill[data-blocked] * { animation-play-state: paused; }
+.record-success-circle { width: 40px; height: 40px; flex: 0 0 40px; display: grid; place-items: center; border-radius: 50%; background: radial-gradient(ellipse at 25% 15%,rgba(255,255,255,.45),transparent 50%),linear-gradient(145deg,#a38cff 0%,#9576f5 35%,#7c6cff 80%); border: 1px solid rgba(255,255,255,.48); box-shadow: inset 0 2px 3px rgba(255,255,255,.42), 0 3px 7px rgba(121,89,210,.22); animation: record-check-bounce 350ms 100ms cubic-bezier(.2,.8,.25,1) both; }
+.record-success-circle svg { width: 25px; height: 25px; overflow: visible; }
+.record-success-circle path { stroke: #fff; stroke-width: 3.25; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: record-check-draw 310ms 250ms ease-out both; }
+.record-success-copy { font-size: 1rem; font-weight: 650; line-height: 1.3; overflow-wrap: anywhere; letter-spacing: .025em; animation: record-copy-enter 220ms 380ms ease-out both; }
+.record-success-pill.is-exiting { animation: record-pill-exit 300ms ease-in both; }
+.record-success-pill.is-exiting[data-paused] { animation: none; opacity: 1; transform: none; }
+.record-success-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@keyframes record-pill-enter { from { opacity: 0; transform: translateY(-18px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes record-check-bounce { 0% { transform: scale(.88); } 62% { transform: scale(1.07); } 100% { transform: scale(1); } }
+@keyframes record-check-draw { to { stroke-dashoffset: 0; } }
+@keyframes record-copy-enter { from { opacity: 0; transform: translateX(8px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes record-liquid-flow { from { transform: translateX(-32%) rotate(-9deg) scaleY(.93); } to { transform: translateX(32%) rotate(8deg) scaleY(1.07); } }
+@keyframes record-liquid-caustic { from { transform: translate(-15%,-3%) scale(.96,1.06); } to { transform: translate(17%,4%) scale(1.06,.96); } }
+@keyframes record-pill-exit { to { opacity: 0; transform: translateY(-20px) scale(.96); } }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .record-success-pill { background: #eee8fb; }.record-success-liquid { display: none; } }
+[data-solid-glass] .record-success-pill { background: #eee8fb; -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-solid-glass] .record-success-liquid { display: none; }
+[data-reduced-motion] .record-success-liquid::before,[data-reduced-motion] .record-success-liquid::after { animation: none; transform: none; }
+[data-reduced-motion] .record-success-pill, [data-reduced-motion] .record-success-circle, [data-reduced-motion] .record-success-copy, [data-reduced-motion] .record-success-circle path { animation: none; transform: none; opacity: 1; stroke-dashoffset: 0; }
+[data-reduced-motion] .record-success-pill.is-exiting { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .record-success-pill,.record-success-circle,.record-success-copy,.record-success-circle path { animation: none; opacity: 1; transform: none; stroke-dashoffset: 0; } .record-success-pill.is-exiting { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .record-success-liquid::before,.record-success-liquid::after { animation: none; transform: none; } }
+@media (prefers-contrast: more) { .record-success-pill { background: rgba(251,249,255,.96); } }
+@media (forced-colors: active) { .record-success-pill { background: Canvas; color: ButtonText; border-color: ButtonText; box-shadow: none; }.record-success-circle { background: ButtonText; border-color: ButtonText; }.record-success-circle path { stroke: Canvas; } }
+@media (forced-colors: active) { .record-success-liquid { display: none; } }

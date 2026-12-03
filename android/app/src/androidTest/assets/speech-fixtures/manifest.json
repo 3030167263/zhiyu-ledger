@@ -1,0 +1,542 @@
+[
+  {
+    "expectedAmountMinor": 1050,
+    "category": "餐饮",
+    "dateKind": "explicit-09-01",
+    "account": "微信",
+    "text": "九月一号，午饭花了十块五，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "00.wav"
+  },
+  {
+    "expectedAmountMinor": 1030,
+    "category": "餐饮",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天午饭花了十块三，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "01.wav"
+  },
+  {
+    "expectedAmountMinor": 3520,
+    "category": "餐饮",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天午饭花了三十五元两角，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "02.wav"
+  },
+  {
+    "expectedAmountMinor": 1500,
+    "category": "餐饮",
+    "dateKind": "explicit-09-01",
+    "account": "支付宝",
+    "text": "九月一号，午饭花了十五元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "03.wav"
+  },
+  {
+    "expectedAmountMinor": 2000,
+    "category": "餐饮",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天午饭花了二十块，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "04.wav"
+  },
+  {
+    "expectedAmountMinor": 150000,
+    "category": "餐饮",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天午饭花了一千五百元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "05.wav"
+  },
+  {
+    "expectedAmountMinor": 5860,
+    "category": "餐饮",
+    "dateKind": "explicit-09-01",
+    "account": "微信",
+    "text": "九月一号，午饭花了五十八块六，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "06.wav"
+  },
+  {
+    "expectedAmountMinor": 10500,
+    "category": "餐饮",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天午饭花了一百零五元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "07.wav"
+  },
+  {
+    "expectedAmountMinor": 9990,
+    "category": "餐饮",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天午饭花了九十九块九，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "08.wav"
+  },
+  {
+    "expectedAmountMinor": 350,
+    "category": "餐饮",
+    "dateKind": "explicit-09-01",
+    "account": "支付宝",
+    "text": "九月一号，午饭花了三元五角，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "09.wav"
+  },
+  {
+    "expectedAmountMinor": 1050,
+    "category": "烟酒饮料",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天买香烟花了十块五，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "10.wav"
+  },
+  {
+    "expectedAmountMinor": 1030,
+    "category": "烟酒饮料",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天买香烟花了十块三，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "11.wav"
+  },
+  {
+    "expectedAmountMinor": 3520,
+    "category": "烟酒饮料",
+    "dateKind": "explicit-09-01",
+    "account": "微信",
+    "text": "九月一号，买香烟花了三十五元两角，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "12.wav"
+  },
+  {
+    "expectedAmountMinor": 1500,
+    "category": "烟酒饮料",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天买香烟花了十五元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "13.wav"
+  },
+  {
+    "expectedAmountMinor": 2000,
+    "category": "烟酒饮料",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天买香烟花了二十块，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "14.wav"
+  },
+  {
+    "expectedAmountMinor": 150000,
+    "category": "烟酒饮料",
+    "dateKind": "explicit-09-01",
+    "account": "支付宝",
+    "text": "九月一号，买香烟花了一千五百元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "15.wav"
+  },
+  {
+    "expectedAmountMinor": 5860,
+    "category": "烟酒饮料",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天买香烟花了五十八块六，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "16.wav"
+  },
+  {
+    "expectedAmountMinor": 10500,
+    "category": "烟酒饮料",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天买香烟花了一百零五元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "17.wav"
+  },
+  {
+    "expectedAmountMinor": 9990,
+    "category": "烟酒饮料",
+    "dateKind": "explicit-09-01",
+    "account": "微信",
+    "text": "九月一号，买香烟花了九十九块九，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "18.wav"
+  },
+  {
+    "expectedAmountMinor": 350,
+    "category": "烟酒饮料",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天买香烟花了三元五角，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "19.wav"
+  },
+  {
+    "expectedAmountMinor": 1050,
+    "category": "通勤交通",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天坐地铁花了十块五，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "20.wav"
+  },
+  {
+    "expectedAmountMinor": 1030,
+    "category": "通勤交通",
+    "dateKind": "explicit-09-01",
+    "account": "支付宝",
+    "text": "九月一号，坐地铁花了十块三，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "21.wav"
+  },
+  {
+    "expectedAmountMinor": 3520,
+    "category": "通勤交通",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天坐地铁花了三十五元两角，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "22.wav"
+  },
+  {
+    "expectedAmountMinor": 1500,
+    "category": "通勤交通",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天坐地铁花了十五元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "23.wav"
+  },
+  {
+    "expectedAmountMinor": 2000,
+    "category": "通勤交通",
+    "dateKind": "explicit-09-01",
+    "account": "微信",
+    "text": "九月一号，坐地铁花了二十块，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "24.wav"
+  },
+  {
+    "expectedAmountMinor": 150000,
+    "category": "通勤交通",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天坐地铁花了一千五百元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "25.wav"
+  },
+  {
+    "expectedAmountMinor": 5860,
+    "category": "通勤交通",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天坐地铁花了五十八块六，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "26.wav"
+  },
+  {
+    "expectedAmountMinor": 10500,
+    "category": "通勤交通",
+    "dateKind": "explicit-09-01",
+    "account": "支付宝",
+    "text": "九月一号，坐地铁花了一百零五元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "27.wav"
+  },
+  {
+    "expectedAmountMinor": 9990,
+    "category": "通勤交通",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天坐地铁花了九十九块九，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "28.wav"
+  },
+  {
+    "expectedAmountMinor": 350,
+    "category": "通勤交通",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天坐地铁花了三元五角，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "29.wav"
+  },
+  {
+    "expectedAmountMinor": 1050,
+    "category": "日用百货",
+    "dateKind": "explicit-09-01",
+    "account": "微信",
+    "text": "九月一号，买日用品花了十块五，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "30.wav"
+  },
+  {
+    "expectedAmountMinor": 1030,
+    "category": "日用百货",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天买日用品花了十块三，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "31.wav"
+  },
+  {
+    "expectedAmountMinor": 3520,
+    "category": "日用百货",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天买日用品花了三十五元两角，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "32.wav"
+  },
+  {
+    "expectedAmountMinor": 1500,
+    "category": "日用百货",
+    "dateKind": "explicit-09-01",
+    "account": "支付宝",
+    "text": "九月一号，买日用品花了十五元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "33.wav"
+  },
+  {
+    "expectedAmountMinor": 2000,
+    "category": "日用百货",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天买日用品花了二十块，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "34.wav"
+  },
+  {
+    "expectedAmountMinor": 150000,
+    "category": "日用百货",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天买日用品花了一千五百元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "35.wav"
+  },
+  {
+    "expectedAmountMinor": 5860,
+    "category": "日用百货",
+    "dateKind": "explicit-09-01",
+    "account": "微信",
+    "text": "九月一号，买日用品花了五十八块六，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "36.wav"
+  },
+  {
+    "expectedAmountMinor": 10500,
+    "category": "日用百货",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天买日用品花了一百零五元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "37.wav"
+  },
+  {
+    "expectedAmountMinor": 9990,
+    "category": "日用百货",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天买日用品花了九十九块九，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "38.wav"
+  },
+  {
+    "expectedAmountMinor": 350,
+    "category": "日用百货",
+    "dateKind": "explicit-09-01",
+    "account": "支付宝",
+    "text": "九月一号，买日用品花了三元五角，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "39.wav"
+  },
+  {
+    "expectedAmountMinor": 1050,
+    "category": "零食饮料",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天喝奶茶花了十块五，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "40.wav"
+  },
+  {
+    "expectedAmountMinor": 1030,
+    "category": "零食饮料",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天喝奶茶花了十块三，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "41.wav"
+  },
+  {
+    "expectedAmountMinor": 3520,
+    "category": "零食饮料",
+    "dateKind": "explicit-09-01",
+    "account": "微信",
+    "text": "九月一号，喝奶茶花了三十五元两角，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "42.wav"
+  },
+  {
+    "expectedAmountMinor": 1500,
+    "category": "零食饮料",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天喝奶茶花了十五元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "43.wav"
+  },
+  {
+    "expectedAmountMinor": 2000,
+    "category": "零食饮料",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天喝奶茶花了二十块，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "44.wav"
+  },
+  {
+    "expectedAmountMinor": 150000,
+    "category": "零食饮料",
+    "dateKind": "explicit-09-01",
+    "account": "支付宝",
+    "text": "九月一号，喝奶茶花了一千五百元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "45.wav"
+  },
+  {
+    "expectedAmountMinor": 5860,
+    "category": "零食饮料",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天喝奶茶花了五十八块六，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "46.wav"
+  },
+  {
+    "expectedAmountMinor": 10500,
+    "category": "零食饮料",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天喝奶茶花了一百零五元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "47.wav"
+  },
+  {
+    "expectedAmountMinor": 9990,
+    "category": "零食饮料",
+    "dateKind": "explicit-09-01",
+    "account": "微信",
+    "text": "九月一号，喝奶茶花了九十九块九，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "48.wav"
+  },
+  {
+    "expectedAmountMinor": 350,
+    "category": "零食饮料",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天喝奶茶花了三元五角，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "49.wav"
+  },
+  {
+    "expectedAmountMinor": 1050,
+    "category": "服饰",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天买衣服花了十块五，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "50.wav"
+  },
+  {
+    "expectedAmountMinor": 1030,
+    "category": "服饰",
+    "dateKind": "explicit-09-01",
+    "account": "支付宝",
+    "text": "九月一号，买衣服花了十块三，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "51.wav"
+  },
+  {
+    "expectedAmountMinor": 3520,
+    "category": "服饰",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天买衣服花了三十五元两角，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "52.wav"
+  },
+  {
+    "expectedAmountMinor": 1500,
+    "category": "服饰",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天买衣服花了十五元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "53.wav"
+  },
+  {
+    "expectedAmountMinor": 2000,
+    "category": "服饰",
+    "dateKind": "explicit-09-01",
+    "account": "微信",
+    "text": "九月一号，买衣服花了二十块，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "54.wav"
+  },
+  {
+    "expectedAmountMinor": 150000,
+    "category": "服饰",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天买衣服花了一千五百元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "55.wav"
+  },
+  {
+    "expectedAmountMinor": 5860,
+    "category": "服饰",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天买衣服花了五十八块六，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "56.wav"
+  },
+  {
+    "expectedAmountMinor": 10500,
+    "category": "服饰",
+    "dateKind": "explicit-09-01",
+    "account": "支付宝",
+    "text": "九月一号，买衣服花了一百零五元，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "57.wav"
+  },
+  {
+    "expectedAmountMinor": 9990,
+    "category": "服饰",
+    "dateKind": "today",
+    "account": "微信",
+    "text": "今天买衣服花了九十九块九，微信支付。",
+    "voice": "Microsoft Huihui Desktop",
+    "file": "58.wav"
+  },
+  {
+    "expectedAmountMinor": 350,
+    "category": "服饰",
+    "dateKind": "today",
+    "account": "支付宝",
+    "text": "今天买衣服花了三元五角，支付宝支付。",
+    "voice": "Microsoft Kangkang",
+    "file": "59.wav"
+  }
+]

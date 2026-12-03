@@ -1,0 +1,78 @@
+/* Original logo and large artwork; small SVG icons are user-approved in v18. */
+.brand-screen { color: #150d39; font-family: "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "PingFang SC", system-ui, sans-serif; box-sizing: border-box; }
+.brand-welcome { position: fixed; inset: 0; background: #f4f2ff url('/branding/welcome-background.jpg') center / cover no-repeat; padding: var(--app-safe-top) var(--app-safe-right) var(--app-safe-bottom) var(--app-safe-left); display: flex; align-items: center; justify-content: center; z-index: 50; }
+.welcome-identity { width: min(60vw, 240px); display: flex; flex-direction: column; align-items: center; gap: 9px; transform: translateY(-12.5vh); }
+.welcome-logo { width: min(55vw, 215px); display: block; filter: drop-shadow(0 8px 14px #a39bc126); }
+.welcome-wordmark { width: min(46vw, 180px); display: block; }
+.welcome-motto { position: absolute; bottom: calc(5% + var(--app-safe-bottom)); left: var(--app-safe-left); right: var(--app-safe-right); text-align: center; color: #7e759e; font-size: 15px; line-height: 2; letter-spacing: .5em; margin: 0; }
+.brand-loading-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.brand-guide { position: relative; isolation: isolate; min-height: 100dvh; padding: calc(72px + var(--app-safe-top)) calc(30px + var(--app-safe-right)) calc(20px + var(--app-safe-bottom)) calc(30px + var(--app-safe-left)); background: #fafaff; display: flex; flex-direction: column; touch-action: pan-y; }
+.brand-guide::before { content: ''; position: absolute; inset: 0; z-index: -1; background: url('/branding/welcome-background.jpg') center / cover no-repeat; opacity: .18; pointer-events: none; }
+.brand-guide-content { width: 100%; max-width: 410px; margin: 0 auto; animation: brand-intro-enter 180ms ease-out; }
+.brand-guide h1 { margin: 0; font-size: clamp(26px, 7.6vw, 32px); font-weight: 800; line-height: 1.43; letter-spacing: -.035em; outline: none; }
+.brand-heading-rule { width: 35px; height: 4px; margin: 17px 0 15px; background: #8c79ea; border-radius: 3px; }
+.brand-guide-copy { color: #777089; font-size: 15px; font-weight: 500; line-height: 1.85; margin: 0; }
+.brand-receipt-frame { width: calc(100% + 60px); height: clamp(300px, 49dvh, 560px); overflow: hidden; margin: 20px -30px 0; display: flex; justify-content: center; align-items: center; }
+.brand-receipt { display: block; width: 135%; flex-shrink: 0; max-width: none; margin: 0; aspect-ratio: 1; object-fit: contain; }
+.brand-features { display: grid; gap: 14px; margin-top: 22px; }
+.brand-feature { width: 100%; text-align: left; font: inherit; display: flex; align-items: center; gap: 13px; padding: 16px 14px; min-height: 99px; border-radius: 23px; border: 1px solid rgba(255,255,255,.9); background: rgba(255,255,255,.78); box-shadow: 0 4px 18px rgba(121,108,185,.035); }
+.brand-feature-copy { min-width: 0; flex: 1; display: grid; gap: 5px; }
+.brand-feature > svg { flex-shrink: 0; color: #a9a2bd; }
+.brand-feature-copy strong { font-size: 18px; font-weight: 800; line-height: 1.4; color: #160d36; }
+.brand-feature-copy > span { color: #858096; font-size: 12px; line-height: 1.7; white-space: pre-line; margin: 0; overflow-wrap: anywhere; }
+.brand-feature-detail { padding: 10px 16px; margin: 0; color: #777089; font-size: 13px; line-height: 1.8; }
+.brand-feature[aria-expanded=true] > svg { transform: rotate(90deg); }
+.brand-feature-icon { width: 53px; height: 57px; object-fit: contain; flex-shrink: 0; border-radius: 18px; }
+.brand-shield { width: min(100%, 180px); display: block; margin: 10px auto 0; object-fit: contain; mask-image: radial-gradient(ellipse at center, #000 55%, transparent 73%); }
+.brand-guide-footer { width: 100%; max-width: 410px; margin: auto auto 0; padding-top: 10px; }
+.brand-guide-dots { display: flex; justify-content: center; gap: 2px; }
+.brand-guide-dots button { width: 34px; height: 34px; display: grid; place-items: center; padding: 0; border: 0; background: none; border-radius: 50%; }
+.brand-guide-dots span { width: 12px; height: 12px; background: #d3ccf9; border-radius: 50%; }
+.brand-guide-dots [aria-current=step] span { background: #7860f6; }
+.brand-guide-start { display: flex; position: relative; justify-content: center; align-items: center; gap: 26px; width: 100%; min-height: 64px; border: 1px solid #b8aaff; border-radius: 38px; background: linear-gradient(145deg, #a18cff, #7659f3 55%, #9075f5); color: white; font: inherit; font-size: 20px; box-shadow: inset 0 2px 3px #ffffff66, 0 8px 20px #8671d92b; margin-top: 8px; }
+.brand-guide-start svg { position: absolute; right: 25px; }
+.brand-guide-next { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 3px auto 0; min-height: 38px; padding: 0 14px; border: 0; background: transparent; color: #75669d; font: inherit; font-size: 13px; }
+.brand-guide-error { color: #ae3052; font-size: 13px; line-height: 1.5; }
+.brand-screen button { cursor: pointer; transition: transform 180ms ease, opacity 180ms ease; }
+.brand-screen button:active { transform: scale(.97); }
+.brand-screen button:focus-visible { outline: 2px solid #6553da; outline-offset: 3px; }
+@keyframes brand-intro-enter { from { opacity: 0; transform: translateX(8px); } to { opacity: 1; transform: none; } }
+@media (max-width: 350px) { .brand-guide { padding-left: calc(22px + var(--app-safe-left)); padding-right: calc(22px + var(--app-safe-right)); }.brand-feature { padding: 13px 11px; gap: 10px; }.brand-feature-icon { width: 45px; height: 49px; }.brand-feature-copy strong { font-size: 16px; } }
+@media (max-height: 740px) { .brand-guide { padding-top: calc(42px + var(--app-safe-top)); }.brand-guide h1 { font-size: 27px; }.brand-receipt { margin-top: 10px; }.brand-features { gap: 10px; margin-top: 18px; }.brand-shield { max-width: 210px; }.brand-guide-copy { font-size: 14px; } }
+@media (min-width: 721px) { .brand-guide { padding-top: calc(52px + var(--app-safe-top)); }.brand-guide h1 { font-size: 32px; }.brand-guide { background-size: cover; }.brand-receipt { max-height: 350px; object-fit: contain; }.brand-shield { max-width: 210px; } }
+@media (prefers-reduced-motion: reduce) { .brand-guide-content { animation: none; }.brand-screen button { transition: none; } }
+/* Match the tall source phone's typography and proportions, not just its art. */
+@media (min-height: 901px) and (max-width: 720px) {
+  .brand-guide { padding-top: calc(58px + var(--app-safe-top)); }
+  .brand-guide-0 { padding-left: calc(36px + var(--app-safe-left)); padding-right: calc(36px + var(--app-safe-right)); }
+  .brand-guide-1 { padding-left: calc(24px + var(--app-safe-left)); padding-right: calc(24px + var(--app-safe-right)); }
+  .brand-guide h1 { font-size: clamp(32px, 10.8vw, 42px); line-height: 1.4; letter-spacing: -.015em; }
+  .brand-guide-copy { font-size: clamp(16px, 4.6vw, 19px); line-height: 1.85; }
+  .brand-feature { padding: 18px 14px; min-height: 144px; }
+  .brand-feature-copy strong { font-size: 22px; }
+  .brand-feature-copy > span { font-size: 15px; line-height: 1.7; }
+  .brand-feature-icon { width: 62px; height: 64px; }
+  .brand-features { gap: 17px; width: calc(100% + 24px); margin-left: -12px; }
+  .brand-shield { width: min(100%, 300px); height: 245px; object-fit: cover; }
+  .brand-guide-start { min-height: 80px; font-size: 23px; width: calc(100% + 24px); margin-left: -12px; }
+  .brand-guide-0 .brand-receipt-frame { width: calc(100% + 72px); margin-left: -36px; margin-right: -36px; }
+  .brand-guide-0 .brand-receipt { width: 155%; transform: translateY(20px); }
+}
+@media (max-width: 350px) { .brand-receipt-frame { width: calc(100% + 44px); margin-left: -22px; margin-right: -22px; } }
+@media (max-height: 500px) { .welcome-identity { gap: 4px; transform: translateY(-5vh); }.welcome-logo { width: 115px; }.welcome-wordmark { width: 100px; }.welcome-motto { bottom: calc(12px + var(--app-safe-bottom)); font-size: 10px; } }
+/* A real status/navigation area reduces usable height; avoid tall-board density
+   on shorter phones even when their full window happens to exceed 900px. */
+@media (min-aspect-ratio: 2/5) and (max-width: 720px) {
+  .brand-guide { padding-top: calc(42px + var(--app-safe-top)); }
+  .brand-guide h1 { font-size: clamp(26px, 7.6vw, 32px); line-height: 1.4; }
+  .brand-guide-copy { font-size: 15px; }
+  .brand-feature { min-height: 99px; padding: 14px; }
+  .brand-feature-copy strong { font-size: 18px; }
+  .brand-feature-copy > span { font-size: 12px; }
+  .brand-feature-icon { width: 53px; height: 57px; }
+  .brand-features { gap: 12px; margin-top: 18px; }
+  .brand-shield { width: min(100%, 200px); height: 175px; object-fit: cover; }
+  .brand-guide-start { min-height: 64px; font-size: 20px; }
+  .brand-receipt-frame { height: min(49dvh, 440px); }
+  .brand-guide-0 .brand-receipt { width: min(135%, 500px); transform: none; }
+}

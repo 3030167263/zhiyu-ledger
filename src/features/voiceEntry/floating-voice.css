@@ -1,0 +1,49 @@
+.voice-liquid { isolation:isolate; background:rgba(234,222,255,.5); border:1px solid rgba(255,255,255,.78); color:#30275d; box-shadow:inset 0 1px 1px #ffffffe6,inset 0 -1px 2px #927cdc1f,0 12px 30px #6751d22e; -webkit-backdrop-filter:blur(18px) saturate(1.35);backdrop-filter:blur(18px) saturate(1.35); }
+.voice-liquid-shine { position:absolute;inset:1px;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:-1;contain:paint; }
+.voice-liquid-shine::before { content:'';position:absolute;inset:-90% -65%;background:linear-gradient(112deg,transparent 30%,#ffffff1f 37%,#ffffffb3 43%,#ffffff24 48%,transparent 55%),radial-gradient(ellipse at 28% 20%,#b196ff33,transparent 48%);animation:voice-glass-flow 3.2s ease-in-out infinite alternate; }
+.floating-voice-anchor { position:fixed;z-index:60;width:56px;height:56px; }
+.floating-voice-button { position:relative;display:grid;place-items:center;width:56px;height:56px;min-width:56px;border-radius:50%;padding:0;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;cursor:grab;outline-offset:4px;transition:box-shadow 180ms, color 180ms; }
+.floating-voice-button svg { position:relative;z-index:1;pointer-events:none; }
+.floating-voice-button:focus-visible { outline:3px solid #7762e2; }
+.floating-voice-button[data-phase=listening] { color:#6b43dd;box-shadow:inset 0 1px 1px #fff,0 0 0 6px #a284ee33,0 12px 30px #6751d23d; }
+.voice-orbit { position:absolute;inset:5px;border:1px solid #9674e955;border-radius:50%;pointer-events:none; }
+.floating-voice-button[data-phase=listening] .voice-orbit { animation:voice-orbit 1.2s ease-out infinite; }
+.floating-voice-button[data-phase=preparing] .voice-orbit,.floating-voice-button[data-phase=recognizing] .voice-orbit { border-color:transparent;border-top-color:#7b57dc;animation:voice-spin 1s linear infinite; }
+[data-dragging] .floating-voice-button { cursor:grabbing;box-shadow:0 12px 30px #6751d252; }
+.floating-voice-hint { position:absolute;right:0;bottom:68px;width:max-content;max-width:min(250px,calc(100vw - 28px));padding:10px 12px;border-radius:16px;background:#f1ebfff0;color:#4e3a83;font-size:13px;line-height:1.6;pointer-events:none;overflow-wrap:anywhere; }
+.floating-voice-hint small { display:block;max-height:4.8em;overflow:hidden; }
+.voice-result-layer { position:fixed;inset:0;z-index:110;display:flex;align-items:flex-end;justify-content:center;box-sizing:border-box;padding-bottom:var(--app-safe-bottom,0px); }
+.voice-result-layer[hidden] { display:none; }
+.voice-result-backdrop { position:absolute;inset:0;border:0;background:#30234426; }
+.voice-result-sheet { position:relative;box-sizing:border-box;width:min(100% - 24px,540px);height:calc(50% - 12px);max-height:calc(50% - 12px);min-height:0;margin:0 12px 12px;display:flex;flex-direction:column;border-radius:28px;overflow:hidden;padding:12px 14px;outline:none;animation:voice-sheet-in 200ms cubic-bezier(.22,1,.36,1); }
+.voice-result-sheet header,.voice-result-sheet footer { position:relative;flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px; }
+.voice-result-sheet header h2 { font-size:18px;line-height:1.4;margin:0; }
+.voice-result-sheet header .section-kicker { font-size:10px;line-height:1.2; }
+.voice-result-sheet .icon-button { min-width:44px;min-height:44px; }
+.voice-result-content { flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scroll-padding:12px; }
+.voice-result-sheet .voice-entry { padding:8px 0;border:0;background:transparent;box-shadow:none;min-width:0; }
+.voice-result-sheet .voice-result-label { display:flex;gap:6px;align-items:center;font-size:12px; }
+.voice-result-sheet textarea { box-sizing:border-box;min-height:66px;height:76px;width:100%;max-width:100%;padding:10px;margin:6px 0;border-radius:16px;background:#ffffff85;resize:vertical;font:inherit;line-height:1.5;color:#30275d; }
+.voice-result-sheet .voice-privacy-note { font-size:11px;line-height:1.6;margin:4px 0 8px; }
+.voice-result-sheet .button { min-height:44px;padding:8px 12px;font-size:13px; }
+.voice-result-sheet footer { padding-top:8px;flex-wrap:wrap;font-size:12px; }
+.voice-result-sheet footer .text-button { min-height:44px; }
+.voice-result-sheet .voice-draft { background:#ffffff70;border:1px solid #ffffff90; }
+.voice-result-sheet .voice-draft-fields { min-width:0; }
+.voice-result-sheet .voice-draft-fields>* { min-width:0;max-width:100%; }
+.voice-result-sheet .voice-draft-fields input { box-sizing:border-box;min-width:0;width:100%; }
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) { .voice-liquid { background:#e9e0faf2; } }
+@keyframes voice-glass-flow { from { transform:translateX(-10%) rotate(-5deg); } to { transform:translateX(12%) rotate(7deg); } }
+@keyframes voice-orbit { to { transform:scale(1.3);opacity:0; } }
+@keyframes voice-spin { to { transform:rotate(360deg); } }
+@keyframes voice-sheet-in { from { opacity:0;transform:translateY(18px); } to { opacity:1;transform:none; } }
+@media(prefers-reduced-motion:reduce) { .voice-liquid-shine::before,.voice-orbit,.voice-result-sheet { animation:none!important; }.floating-voice-button { transition:none!important; } }
+
+.voice-result-sheet .review-summary {margin:0;padding:0;border:0;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:4px}
+.voice-result-sheet .review-summary>* {min-width:0;max-width:100%}
+.voice-result-sheet .review-summary .draft-amount-button {padding:4px 8px}
+.voice-result-sheet .review-summary .draft-amount-button strong {font-size:16px;white-space:normal}
+
+.voice-result-sheet .review-summary .draft-amount-button{order:-1;max-width:100%}
+.voice-review-counts{margin:2px 0;font-size:12px;overflow-wrap:anywhere}
+.pending-entries{padding:.7rem;border:1px solid #a496bc;border-radius:.8rem;margin:.5rem 0}.pending-entries summary{cursor:pointer;font-weight:600}.pending-entries button{display:flex;align-items:center;justify-content:space-between;gap:.5rem;width:100%;padding:.65rem 0;background:none;border:0;border-bottom:1px solid #b9afc5;color:inherit;text-align:left}.pending-entries button span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pending-entries small{flex:none}

@@ -1,0 +1,44 @@
+{
+  "engine": "sherpa-ncnn-2.1.15",
+  "model": "marcoyang/sherpa-ncnn-streaming-zipformer-zh-14M-2023-02-23",
+  "revision": "caf018c3b4ab7fabb313cbf89066283d38324682",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "name": "decoder_jit_trace-pnnx.ncnn.bin",
+      "bytes": 3548808,
+      "sha256": "efe0670c3303ddb5988885b9004c0dc7df1a7c77dad0aad4ee2bc00b904fe4fd"
+    },
+    {
+      "name": "decoder_jit_trace-pnnx.ncnn.param",
+      "bytes": 438,
+      "sha256": "2e72cd5dfd2299150b3e7389c5a97ecd8dee6f937e77162294646ae3d91c0b17"
+    },
+    {
+      "name": "encoder_jit_trace-pnnx.ncnn.bin",
+      "bytes": 17353204,
+      "sha256": "ab6627f0bad28738e3a4a7ea0c6dbb7c231f18e1f16c7454465dae22557eb6ce"
+    },
+    {
+      "name": "encoder_jit_trace-pnnx.ncnn.param",
+      "bytes": 131638,
+      "sha256": "461946e4d609c50ad56e05997e8b0574b85c5a054c97078f9774ba2f288d1515"
+    },
+    {
+      "name": "joiner_jit_trace-pnnx.ncnn.bin",
+      "bytes": 3875600,
+      "sha256": "837f13b40a01ff8af10bbe33d32fb0273d46f7470ac9fc6e242980c80d8d86dc"
+    },
+    {
+      "name": "joiner_jit_trace-pnnx.ncnn.param",
+      "bytes": 489,
+      "sha256": "8f01409278f72e8ab5c5fe3c94ffe1c7c533ceaa25965887cb56bb9314b2b8ea"
+    },
+    {
+      "name": "tokens.txt",
+      "bytes": 48697,
+      "sha256": "8b294db9045d6e5f94647f4c1eec1af4da143a75053c399611444b378ff966ac"
+    }
+  ],
+  "totalBytes": 24958874
+}

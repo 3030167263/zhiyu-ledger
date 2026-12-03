@@ -1,0 +1,46 @@
+.smart-bookkeeping { display: grid; gap: 18px; min-width: 0; }
+.smart-bookkeeping header h1 { margin: 0 0 8px; }
+.smart-bookkeeping .panel { min-width: 0; overflow-wrap: anywhere; }
+.smart-bookkeeping .panel h2 { margin-top: 0; }
+.smart-check { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; min-height: 44px; }
+.smart-check input[type=checkbox] { width: 20px; height: 20px; flex: 0 0 20px; accent-color: #7864ec; }
+.smart-check small { flex-basis: 100%; color: var(--text-muted, #817b99); }
+.smart-controls { display: grid; gap: 12px; }
+.smart-source-row { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.smart-mappings { display: grid; gap: 12px; }
+.smart-mapping-row { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr) auto auto; gap: 8px; margin: 12px 0; }
+.smart-mapping-row input { width: 100%; min-width: 0; }
+.smart-message,.smart-risk { padding: 12px; border-radius: 16px; background: rgba(237,229,255,.75); overflow-wrap: anywhere; }
+.smart-candidates { display: grid; gap: 12px; }
+.smart-candidates article { display: grid; gap: 8px; padding: 16px; border: 1px solid rgba(210,205,233,.65); border-radius: 20px; background: rgba(255,255,255,.35); }
+.smart-candidates article>span { font-size: 1.3rem; color: #cf4a70; font-weight: 650; overflow-wrap: anywhere; }
+.smart-candidates article small { color: var(--text-muted,#817b99); }
+.smart-candidates article p { margin: 0; }
+.smart-review-amount { width: 100%; min-height: 64px; border-radius: 20px; border: 1px solid #d9d0f7; background: rgba(239,233,255,.7); color: #6150cc; font-size: 1.8rem; font-weight: 650; overflow-wrap: anywhere; }
+.smart-review-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin: 14px 0; }
+.smart-review-fields label { display: grid; gap: 6px; min-width: 0; }
+.smart-review-fields input { width: 100%; min-width: 0; }
+.smart-full-row { grid-column: 1 / -1; }
+.smart-dialog-layer,.payment-detail-layer { overscroll-behavior: contain; }
+.smart-dialog-layer .modal { max-height: calc(100% - 24px); overflow-y: auto; min-height: 0; min-width: 0; }
+.smart-dialog-layer .smart-review { display: flex; flex-direction: column; overflow: hidden; }
+.smart-review-content { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 2px; }
+.smart-review>.panel-title,.smart-review>.button-row { flex: 0 0 auto; }
+.smart-review>.button-row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.5fr); gap: 10px; padding-top: 12px; }
+.smart-review>.button-row .button { white-space: normal; min-width: 0; min-height: 44px; }
+.smart-bookkeeping button { min-height: 44px; }
+.recognition-state { display: flex; align-items: center; gap: 8px; min-height: 44px; margin: 0; padding: 10px 12px; border: 1px solid rgba(215,205,242,.65); border-radius: 16px; background: rgba(233,225,251,.5); color: #635481; overflow-wrap: anywhere; }
+.recognition-state[data-state=recognizing_on_device] svg,.recognition-state[data-state=capturing] svg { animation: recognition-breathe 900ms ease-in-out infinite alternate; }
+.recognition-state[data-state=candidate_saved] { animation: recognition-result-in 180ms ease-out; }
+@keyframes recognition-breathe { from { opacity: .5; transform: scale(.95); } to { opacity: 1; transform: scale(1.05); } }
+@keyframes recognition-result-in { from { transform: translateY(3px); opacity: .5; } to { transform: translateY(0); opacity: 1; } }
+@media(prefers-reduced-motion:reduce) { .recognition-state,.recognition-state svg { animation: none!important; } }
+@media(max-width:600px) { .smart-mapping-row { grid-template-columns: minmax(0,1fr); }.smart-source-row { grid-template-columns: minmax(0,1fr); } }
+@media(max-width:360px) { .smart-review-fields { grid-template-columns: minmax(0,1fr); } }
+
+.payment-mode-choice{min-width:0;margin:.5rem 0;padding:.45rem .7rem;border:1px solid #c9bfd3;border-radius:.75rem}
+.payment-mode-choice legend{padding:0 .25rem;font-weight:650}
+.payment-mode-choice label{display:flex;align-items:flex-start;gap:.55rem;padding:.55rem .15rem;cursor:pointer}
+.payment-mode-choice input[type=radio]{width:1.1rem;height:1.1rem;flex:none;margin:.2rem 0 0;accent-color:#765293}
+.payment-mode-choice span,.payment-mode-choice small{display:block;min-width:0}
+.payment-mode-choice small{margin-top:.1rem;line-height:1.4}

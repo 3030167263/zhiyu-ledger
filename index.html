@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <link rel="icon" type="image/png" href="./app-icon.png" />
+    <link rel="preload" as="image" href="./branding/app-icon.png" />
+    <link rel="preload" as="image" href="./branding/wordmark.png" />
+    <link rel="preload" as="image" href="./branding/welcome-background.jpg" />
+    <title>知余</title>
+    <!-- Critical welcome layout paints before application styles or modules. -->
+    <style>
+      :root{--app-safe-top:var(--app-native-safe-top,env(safe-area-inset-top,0px));--app-safe-right:var(--app-native-safe-right,env(safe-area-inset-right,0px));--app-safe-bottom:var(--app-native-safe-bottom,env(safe-area-inset-bottom,0px));--app-safe-left:var(--app-native-safe-left,env(safe-area-inset-left,0px));}
+/* Shared by the HTML first paint and React fallback. Never wait for ledger JS. */
+.brand-welcome { position:fixed; inset:0; margin:0; box-sizing:border-box; color:#150d39; font-family:"Microsoft YaHei UI","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif; background:#f4f2ff url('./branding/welcome-background.jpg') center/cover no-repeat; padding:var(--app-safe-top,env(safe-area-inset-top,0px)) var(--app-safe-right,env(safe-area-inset-right,0px)) var(--app-safe-bottom,env(safe-area-inset-bottom,0px)) var(--app-safe-left,env(safe-area-inset-left,0px)); display:flex; align-items:center; justify-content:center; z-index:50; }
+.welcome-identity { width:min(60vw,240px); display:flex; flex-direction:column; align-items:center; gap:9px; transform:translateY(-12.5vh); }
+.welcome-logo { width:min(55vw,215px); display:block; filter:drop-shadow(0 8px 14px #a39bc126); }
+.welcome-wordmark { width:min(46vw,180px); display:block; }
+.welcome-motto { position:absolute; bottom:calc(5% + var(--app-safe-bottom,env(safe-area-inset-bottom,0px))); left:var(--app-safe-left,0px); right:var(--app-safe-right,0px); text-align:center; color:#7e759e; font-size:15px; line-height:2; letter-spacing:.5em; margin:0; }
+.brand-loading-status { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+.startup-error { position:absolute; left:20px; right:20px; bottom:calc(16% + var(--app-safe-bottom,0px)); max-width:420px; margin:auto; padding:14px; border-radius:18px; background:#faf8ffed; color:#574c76; text-align:center; font-size:14px; }
+.startup-error[hidden] { display:none; }
+.startup-error button { min-height:44px; padding:0 22px; border:1px solid #c9bffc; border-radius:14px; background:#7b63ec; color:white; font:inherit; cursor:pointer; }
+@media(max-height:500px) { .welcome-identity { gap:4px; transform:translateY(-5vh); }.welcome-logo { width:115px; }.welcome-wordmark { width:100px; }.welcome-motto { bottom:calc(12px + var(--app-safe-bottom,0px)); font-size:10px; }.startup-error { bottom:10px; right:12px; left:auto; width:180px; } }
+    </style>
+  </head>
+  <body style="margin:0;background-color:#f4f2ff">
+    <section id="startup-welcome" class="brand-welcome brand-screen" aria-label="知余欢迎页" aria-busy="true">
+      <div class="welcome-identity">
+        <img class="welcome-logo" src="./branding/app-icon.png" alt="" />
+        <img class="welcome-wordmark" src="./branding/wordmark.png" alt="知余，知收支，见生活" />
+      </div>
+      <p class="welcome-motto">记录每一笔，<br />让生活更从容。</p>
+      <span class="brand-loading-status" role="status">正在打开你的本地账本…</span>
+      <div id="startup-error" class="startup-error" role="alert" hidden>
+        <p>暂时无法打开软件，请重试。已有账本不会被清除。</p>
+        <button id="startup-retry" type="button">重新打开</button>
+      </div>
+    </section>
+    <div id="root"></div>
+    <script src="./branding/startup.js"></script>
+    <script type="module" src="/src/bootstrap.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+/* User-approved compact viewport layout; artwork and onboarding key are unchanged. */
+.brand-guide {
+  height:100dvh; min-height:0; box-sizing:border-box;
+  padding:calc(20px + var(--app-safe-top)) calc(20px + var(--app-safe-right)) calc(10px + var(--app-safe-bottom)) calc(20px + var(--app-safe-left));
+  display:grid; grid-template-rows:minmax(0,1fr) auto; gap:8px; overflow:hidden;
+}
+.brand-guide-content { min-height:0; height:100%; display:flex; flex-direction:column; overflow-y:auto; overflow-x:hidden; overscroll-behavior:contain; scrollbar-width:thin; }
+.brand-guide h1 { font-size:clamp(26px,7.2vw,32px); line-height:1.3; letter-spacing:-.02em; flex-shrink:0; }
+.brand-heading-rule { height:3px; margin:10px 0; flex-shrink:0; }
+.brand-guide-copy { font-size:14px; line-height:1.55; flex-shrink:0; }
+.brand-receipt-frame,.brand-guide-0 .brand-receipt-frame { flex:1 1 0; min-height:0; width:100%; height:auto; overflow:hidden; margin:10px 0 0; }
+.brand-guide-0 .brand-receipt { width:100%; height:100%; max-height:none; object-fit:contain; transform:none; margin:0; }
+.brand-features { width:100%; margin:12px 0 0; gap:8px; flex-shrink:0; }
+.brand-feature { min-height:clamp(74px,11dvh,96px); padding:10px 12px; gap:10px; border-radius:20px; }
+.brand-feature-icon { width:48px; height:48px; border-radius:15px; }
+.brand-feature-copy { gap:4px; }
+.brand-feature-copy strong { font-size:18px; line-height:1.25; }
+.brand-feature-copy > span { font-size:12px; line-height:1.45; white-space:normal; overflow-wrap:normal; }
+.brand-shield { flex:1 1 0; min-height:0; width:min(100%,280px); height:auto; max-height:240px; margin:8px auto 0; object-fit:contain; }
+.brand-guide-footer { margin:0 auto; padding-top:0; }
+.brand-guide-dots { gap:0; }
+.brand-guide-dots button { width:44px; height:44px; }
+.brand-guide-dots span { width:9px; height:9px; }
+.brand-guide-start,.brand-guide-next { width:100%; height:48px; min-height:48px; margin:0; font-size:18px; border-radius:26px; }
+.brand-guide-next { font-size:15px; }
+.brand-guide-start svg { color:#fff; stroke:#fff; }
+.brand-guide-error { margin:4px 0; font-size:12px; }
+.brand-detail-layer { position:fixed; inset:0 0 auto; height:100dvh; z-index:160; display:flex; align-items:flex-end; justify-content:center; }
+.brand-detail-backdrop { position:absolute; inset:0; border:0; background:#211a424d; }
+.brand-detail-sheet { position:relative; width:min(100%,480px); max-height:85%; overflow:auto; box-sizing:border-box; padding:20px 22px calc(20px + var(--app-safe-bottom)); border-radius:26px 26px 0 0; background:#faf8ff; color:#261a47; font-family:system-ui,sans-serif; outline:none; }
+.brand-detail-sheet header { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.brand-detail-sheet h2 { margin:0; font-size:22px; }
+.brand-detail-sheet button { width:44px; height:44px; border:0; border-radius:14px; background:#ede7ff; display:grid; place-items:center; }
+.brand-detail-sheet p { font-size:15px; line-height:1.8; margin:12px 0 0; }
+@media(max-height:650px) {
+  .brand-guide { padding-top:calc(12px + var(--app-safe-top)); gap:4px; }
+  .brand-guide h1 { font-size:26px; }
+  .brand-feature { min-height:74px; padding:8px 10px; }
+  .brand-feature-copy strong { font-size:16px; }
+  .brand-feature-icon { width:44px; height:44px; }
+  .brand-features { margin-top:8px; gap:6px; }
+  .brand-shield { margin-top:4px; max-height:100px; }
+}
+@media(max-height:420px) {
+  .brand-receipt-frame { flex:none; height:100px; }
+  .brand-shield { flex:none; height:80px; }
+}
